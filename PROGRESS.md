@@ -1,6 +1,11 @@
 # Bastet Agent OS Progress
 
-Last updated: 2026-09-02
+Last updated: 2026-09-28
+
+Project temporarily archived by owner decision. Production v0.37.0 is stopped,
+autostart disabled, maintenance fence retained; public v0.38.0 remains undeployed.
+Backups and restart instructions: [archive handoff](docs/ARCHIVE-2026-09-28.md).
+The implementation history below is retained; it is not an active work plan.
 
 ## Current project status
 

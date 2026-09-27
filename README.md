@@ -1,5 +1,7 @@
 # 🐈 Bastet Agent OS
 
+> Temporarily archived as of 2026-09-28. Development and production operation are paused; code and data are retained. See [archive status and restart handoff](docs/ARCHIVE-2026-09-28.md). Latest public release: v0.38.0; preserved production installation: v0.37.0, stopped with autostart disabled.
+
 [![PyPI](https://img.shields.io/pypi/v/bastet-agent-os?label=pypi)](https://pypi.org/project/bastet-agent-os/)
 [![Python](https://img.shields.io/pypi/pyversions/bastet-agent-os?label=python)](https://pypi.org/project/bastet-agent-os/)
 [![CI](https://img.shields.io/github/actions/workflow/status/yamantaka520/Bastet-Agent-OS/ci.yml?branch=main&label=CI)](https://github.com/yamantaka520/Bastet-Agent-OS/actions/workflows/ci.yml)

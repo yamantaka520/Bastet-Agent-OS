@@ -1,5 +1,7 @@
 # 🐈 Bastet Agent OS
 
+> 2026-09-28 起暫時封存，開發與正式營運暫停，程式及資料保留。詳見[封存狀態與重啟交接](docs/ARCHIVE-2026-09-28.md)。最後公開版 v0.38.0；正式安裝保留 v0.37.0，服務已停止並停用自啟。
+
 [![PyPI](https://img.shields.io/pypi/v/bastet-agent-os?label=pypi)](https://pypi.org/project/bastet-agent-os/)
 [![Python](https://img.shields.io/pypi/pyversions/bastet-agent-os?label=python)](https://pypi.org/project/bastet-agent-os/)
 [![CI](https://img.shields.io/github/actions/workflow/status/yamantaka520/Bastet-Agent-OS/ci.yml?branch=main&label=CI)](https://github.com/yamantaka520/Bastet-Agent-OS/actions/workflows/ci.yml)

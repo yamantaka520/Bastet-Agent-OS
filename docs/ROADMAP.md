@@ -1,6 +1,10 @@
 # Roadmap
 
-Last updated: 2026-09-02 · current version 0.37.x
+Last updated: 2026-09-28 · public version 0.38.0 · temporarily archived
+
+All roadmap work is paused by owner decision. Production v0.37.0 has been stopped
+with autostart disabled. These items are retained for possible future evaluation,
+not authorized for automatic continuation. See [archive handoff](ARCHIVE-2026-09-28.md).
 
 M0–M6 are done ([PROGRESS.md](../PROGRESS.md) says what was verified where). What
 follows is ordered by how much it would change daily use, not by how interesting
